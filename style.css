@@ -1,0 +1,185 @@
+/* style for dead code market */
+
+body {
+  background-color: black;
+  color: #dddddd;
+  font-family: "Courier New", monospace;
+}
+
+a {
+  color: #39ff14;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+}
+
+/* menu */
+.navbar {
+  background-color: #111111;
+  border-bottom: 2px solid #39ff14;
+}
+
+.navbar-brand {
+  color: #39ff14 !important;
+}
+
+.nav-link {
+  color: white !important;
+}
+
+.nav-link:hover {
+  color: #39ff14 !important;
+}
+
+/* big box at the top of home page */
+.hero {
+  background-color: #1a1a1a;
+  border: 1px solid #444444;
+  text-align: center;
+  padding: 70px 20px;
+  margin-top: 30px;
+}
+
+/* title with glitch */
+.glitch {
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  animation: glitch 1.5s infinite;
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 3px 0 red, -3px 0 cyan;
+  }
+  25% {
+    text-shadow: -3px 0 red, 3px 0 cyan;
+  }
+  50% {
+    text-shadow: 2px 2px red, -2px -2px cyan;
+  }
+  75% {
+    text-shadow: -2px 0 red, 2px 0 cyan;
+  }
+  100% {
+    text-shadow: 3px 0 red, -3px 0 cyan;
+  }
+}
+
+/* the _ after the slogan */
+.cursor {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* my button */
+.btn-green {
+  background-color: black;
+  color: #39ff14;
+  border: 1px solid #39ff14;
+}
+
+.btn-green:hover {
+  background-color: #39ff14;
+  color: black;
+}
+
+/* carousel */
+.slide {
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.slide1 {
+  background-color: #2b0000;
+}
+
+.slide2 {
+  background-color: #00222b;
+}
+
+.slide3 {
+  background-color: #1c1c1c;
+}
+
+/* cards */
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #444444;
+  color: #dddddd;
+}
+
+.card:hover {
+  border: 1px solid #39ff14;
+}
+
+.emoji {
+  font-size: 50px;
+  text-align: center;
+  padding: 20px;
+  background-color: #111111;
+}
+
+.price {
+  color: #39ff14;
+  font-weight: bold;
+}
+
+/* modal */
+.modal-content {
+  background-color: #111111;
+  border: 1px solid red;
+  color: white;
+}
+
+/* obituaries page */
+.dates {
+  color: red;
+}
+
+.cause {
+  color: gray;
+  font-style: italic;
+}
+
+/* contact form */
+.form-control {
+  background-color: #111111;
+  color: white;
+  border: 1px solid #444444;
+}
+
+.form-control:focus {
+  background-color: #111111;
+  color: white;
+  border-color: #39ff14;
+  box-shadow: none;
+}
+
+/* titles of each part */
+.title {
+  color: white;
+  border-left: 5px solid #39ff14;
+  padding-left: 10px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  color: gray;
+  padding: 20px;
+  margin-top: 50px;
+  border-top: 1px solid #444444;
+}
