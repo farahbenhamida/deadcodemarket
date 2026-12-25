@@ -33,9 +33,12 @@ a:hover {
   color: #39ff14 !important;
 }
 
-/* big box at the top of home page */
+/* big box at the top of the home page */
 .hero {
   background-color: #1a1a1a;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("images/server-room.jpeg");
+  background-size: cover;
+  background-position: center;
   border: 1px solid #444444;
   text-align: center;
   padding: 70px 20px;
@@ -99,18 +102,20 @@ a:hover {
   justify-content: center;
   align-items: center;
   text-align: center;
+  background-size: cover;
+  background-position: center;
 }
 
 .slide1 {
-  background-color: #2b0000;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("images/hoodie.jpeg");
 }
 
 .slide2 {
-  background-color: #00222b;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("images/server-room.jpeg");
 }
 
 .slide3 {
-  background-color: #1c1c1c;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("images/pins.jpeg");
 }
 
 /* cards */
@@ -124,11 +129,10 @@ a:hover {
   border: 1px solid #39ff14;
 }
 
-.emoji {
-  font-size: 50px;
-  text-align: center;
-  padding: 20px;
-  background-color: #111111;
+/* product photos (same size for all) */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
 }
 
 .price {
