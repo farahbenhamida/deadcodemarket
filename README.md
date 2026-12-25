@@ -9,7 +9,7 @@ J'ai choisi ce thème parce que c'est un humour que les développeurs comprennen
 ## Les pages
 
 - **index.html** : la page d'accueil, avec le titre qui "glitch", un carousel et une petite présentation de la boutique
-- **collection.html** : les produits (hoodie, stickers, poster, carnet, pins, bougie) et un fond d'écran à télécharger
+- **collection.html** : les produits (hoodie, stickers, poster, carnet, pins, bougie) avec leurs photos, et un fond d'écran à télécharger
 - **obituaries.html** : les "nécrologies" de logiciels disparus (Windows Vista, Flash, Google+, Internet Explorer, MSN, Clippy)
 - **contact.html** : un formulaire de contact et mes infos
 
@@ -40,6 +40,7 @@ Comme le jumbotron n'existe plus dans Bootstrap 5, j'ai fait mon propre bloc `.h
 - L'effet glitch du titre avec `@keyframes` et `text-shadow`
 - Le curseur qui clignote après le slogan
 - Le centrage du texte du carousel avec flexbox
+- Les photos de fond avec un voile noir (`linear-gradient`) pour que le texte reste lisible
 - Mes classes personnalisées (`.hero`, `.title`, `.btn-green`, `.price`...)
 
 ## Structure du projet
@@ -50,8 +51,11 @@ deadcodemarket/
 ├── collection.html
 ├── obituaries.html
 ├── contact.html
-└── style.css
+├── style.css
+└── images/
 ```
+
+Le dossier `images` contient les photos des produits.
 
 ## Pour voir le site
 
@@ -66,9 +70,9 @@ git clone https://github.com/farahbenhamida/deadcodemarket.git
 
 ## Ce que je pourrais améliorer
 
-- Ajouter de vraies photos pour les produits
 - Faire une page 404 personnalisée
 - Faire un vrai formulaire qui envoie un mail (là il utilise juste `mailto`)
+- Ajouter une page "Manifesto" plus longue
 
 ## Auteur
 
