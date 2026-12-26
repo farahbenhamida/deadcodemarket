@@ -20,7 +20,7 @@ J'ai choisi ce thème parce que c'est un humour que les développeurs comprennen
 - Bootstrap 5.3 (avec le CDN)
 - Git et GitHub
 
-Je n'ai pas écrit de JavaScript. Le seul JS du site est celui de Bootstrap (pour le carousel, le modal et le menu sur mobile).
+
 
 ## Les composants Bootstrap utilisés
 
